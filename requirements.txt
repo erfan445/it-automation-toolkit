@@ -1,0 +1,4 @@
+# The toolkit runs on the Python standard library alone.
+# psutil is optional and only enhances the system-health command
+# (CPU %, memory, uptime). Everything else works without it.
+psutil>=5.9

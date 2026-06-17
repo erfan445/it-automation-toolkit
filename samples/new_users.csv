@@ -1,0 +1,7 @@
+first_name,last_name,department,email
+John,Doe,IT,john.doe@example.com
+Sarah,Smith,Sales,sarah.smith@example.com
+Mike,Brown,Finance,mike.brown@example.com
+Lisa,,HR,lisa@example.com
+Tom,Wilson,Support,not-an-email
+Anna,Davis,Sales,anna.davis@example.com
